@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cinéma du Village - Films tendances</title>
+  <link rel="stylesheet" href="./assets/css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo">The show time</div>
+    <nav class="nav-links">
+      <a href="index.html" class="active">Accueil</a>
+      <a href="search.html">Recherche</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <h1>Films tendances</h1>
+        <p>Découvrez une sélection de films à ne pas manquer.</p>
+      </div>
+      <div class="hero-actions">
+        <a class="button" href="search.html">Chercher un film</a>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-header">
+        <h2>Notre sélection</h2>
+        <div class="section-actions">
+          <button id="load-2024-btn" class="button secondary">Charger plus de films de 2024</button>
+        </div>
+      </div>
+      <div id="trending-status" class="status-message"></div>
+      <div id="trending-grid" class="grid"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Projet pédagogique - OMDb API</p>
+  </footer>
+
+  <script type="module" src="./assets/js/index.js"></script>
+</body>
+</html>

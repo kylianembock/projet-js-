@@ -1,0 +1,14 @@
+{
+  "name": "cinema-omdb",
+  "version": "1.0.0",
+  "description": "Mini-projet Cinéma utilisant l'API OMDb",
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "keywords": [
+    "omdb",
+    "cinema",
+    "javascript",
+    "frontend"
+  ]
+}

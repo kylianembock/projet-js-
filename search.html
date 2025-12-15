@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recherche de films - The show time</title>
+  <link rel="stylesheet" href="./assets/css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo">The show time</div>
+    <nav class="nav-links">
+      <a href="index.html">Accueil</a>
+      <a href="search.html" class="active">Recherche</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="section">
+      <div class="section-header">
+        <h1>Recherche en temps réel</h1>
+        <p>Commencez à taper pour rechercher des films via OMDb.</p>
+      </div>
+      <form id="search-form" class="search-bar">
+        <input id="search-input" type="text" placeholder="Ex : Inception" aria-label="Recherche de films">
+        <button type="submit" class="button">Rechercher</button>
+      </form>
+      <div id="search-status" class="status-message"></div>
+      <div id="results-grid" class="grid"></div>
+      <div class="section-actions centered">
+        <button id="load-more-btn" class="button secondary" disabled>Charger plus de résultats</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Projet pédagogique - OMDb API</p>
+  </footer>
+
+  <script type="module" src="./assets/js/search.js"></script>
+</body>
+</html>
